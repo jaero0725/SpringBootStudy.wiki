@@ -1,7 +1,7 @@
 # Simple eCommerce Application
 
 ## :clipboard: 개발환경
-* Eclipse & IntelliJ
+* Eclipse 
 * Postman
 * MySQL Workbench
 * Sourcetree
