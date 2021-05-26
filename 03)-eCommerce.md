@@ -38,3 +38,19 @@ SubCategory를 가질 수 있다.
 |POST| /api/categories <br> Body { "name": "C1", "price": 100.00 }|하나의 category을 생성한다|
 |PUT| /api/categories/{id} <br> Body { "name": "C1", "price": 100.00 }|하나의 category을 수정한다|
 |DELETE| /api/categories/{id} |특정 id를 가진 category를 삭제한다|
+
+<br>
+
+#### 2.  Add / Remove child categories CategorySubcategoriesController.java
+|HTTP|URL|설명|
+|----|------------|---|
+|GET| /api/categories/{parentid}/subcategories |특정 parentid를 가진 카테고리에 속한 자식카테고리를 조회한다.|
+|POST| /api/categories/{parentid}/subcategories/{childid}|Parent category와 child category를 연결한다|
+|DELETE| /api/categories/{parentid}/subcategories/{childid}|Parent category에서 child category를 제거한다|
+
+#### 3.   Link / Unlink products, CategoryProductsController.java
+|HTTP|URL|설명|
+|----|------------|---|
+|GET| /api/categories/{categoryid}/products |특정 id를 가진 category에 속한 모든 product를 조회한다|
+|POST| /api/categories/{categoryid}/products/{productid}|Product를 category에 넣는다|
+|DELETE| /api/categories/{categoryid}/products/{productid}|Product를 category에서 제거한다|
