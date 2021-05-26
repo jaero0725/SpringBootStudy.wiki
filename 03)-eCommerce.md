@@ -18,7 +18,7 @@ category는 'Audio & Video Components', 'Camera & Photo', ‘Computers’
 SubCategory를 가질 수 있다.
 
 ## :clipboard:  Rest API
-####  Product CRUD ( URL: /api/products), ProductController.java
+####  1. Product CRUD ( URL: /api/products), ProductController.java
 |HTTP|URL|설명|
 |----|------------|---|
 |GET| /api/products |모든 product를 조회한다|
