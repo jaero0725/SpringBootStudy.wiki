@@ -27,7 +27,6 @@ SubCategory를 가질 수 있다.
 |POST| /api/products <br> Body { "name": "P1", "price": 100.00 }|하나의 product을 생성한다|
 |PUT| /api/products/{id} <br> Body { "name": "P1", "price": 100.00 }|하나의 product을 수정한다|
 |DELETE| /api/products/{id} |특정 id를 가진 product를 삭제한다|
-<br>
 
 ### Categories
 #### 1.  category CRUD ( URL: /api/categories), CategoryController.java
@@ -38,8 +37,6 @@ SubCategory를 가질 수 있다.
 |POST| /api/categories <br> Body { "name": "C1", "price": 100.00 }|하나의 category을 생성한다|
 |PUT| /api/categories/{id} <br> Body { "name": "C1", "price": 100.00 }|하나의 category을 수정한다|
 |DELETE| /api/categories/{id} |특정 id를 가진 category를 삭제한다|
-
-<br>
 
 #### 2.  Add / Remove child categories CategorySubcategoriesController.java
 |HTTP|URL|설명|
