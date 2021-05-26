@@ -19,8 +19,12 @@ SubCategory를 가질 수 있다.
 
 ## :clipboard:  Rest API
 ####  Product CRUD ( URL: /api/products), ProductController.java
-|제목|내용|설명|
-|------|---|---|
-|테스트1|테스트2|테스트3|
-|테스트1|테스트2|테스트3|
-|테스트1|테스트2|테스트3|
+|URL|설명|
+|------|---|
+|GET, /api/products |모든 product를 조회한다|
+|GET, /api/products/{id}|특정 id를 가진 product를 조회한다|
+|POST, /api/products
+Body { "name": "P1", "price": 100.00 }|하나의 product을 생성한다|
+|PUT, /api/products/{id}
+Body { "name": "P1", "price": 100.00 }|하나의 product을 수정한다|
+|DELETE, /api/products/{id} |특정 id를 가진 product를 삭제한다|
