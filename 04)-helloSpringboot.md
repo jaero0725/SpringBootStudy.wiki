@@ -81,5 +81,5 @@ public class Application {
 </dependency>
 ~~~
 
-> default : /heath and /info 가 노출되어 있음. 
-> Endpoints are prefixed with : /actuator  -> /acutator/health 
+> default : /heath and /info 가 노출되어 있음. <br>
+> Endpoints are prefixed with : /actuator  -> /acutator/health <br>
