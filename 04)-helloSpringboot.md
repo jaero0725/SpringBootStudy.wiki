@@ -1,8 +1,8 @@
-Spring Boot 를 왜사용하는지?
+### Spring Boot 를 왜사용하는지?
 - 생산성
 - Time to Market
 
-Spring Boot 의 장점?
+### Spring Boot 의 장점?
 1) 수동적인 설정의 양을 최소화
  - auto-configuration - 관련된 클래스가 있음.
  - props files & JAR classpath을 기반으로해서 자동으로 설정함.  
