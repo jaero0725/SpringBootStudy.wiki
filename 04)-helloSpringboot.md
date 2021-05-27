@@ -1,4 +1,4 @@
-# Spring Boot 관련 개념 
+## Spring Boot 관련 개념 
 ### 1. Spring Boot 를 왜사용하는지?
 >  1) 생산성
 >  2) Time to Market - 적시에 출시하는게 중요하기 때문.
@@ -13,6 +13,9 @@
 > #### 3) embedded server 제공 <br>
 > 애플리케이션 안에 내장 서버를 가지고 있어서 별도 설치 없이 빠르게 시작 할 수 있다. <br>
 
-### 3. Spring Boot 와 Spring MVC, Spring Rest를 대체하는것인가? 
+### 3. Spring Boot 와 Spring MVC, Spring Rest를 대체하는 것인가? 
 > #### NO, Spring Boot가 Spring technologies를 활용 하는 것이다. 
 ![1](https://user-images.githubusercontent.com/55049159/119787099-ce341f80-bf0b-11eb-9b5c-30218740cbaf.PNG)
+
+##  스프링 부트 3가지 특징
+###  1. Auto Configuration 
