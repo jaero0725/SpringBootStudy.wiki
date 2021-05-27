@@ -25,6 +25,19 @@
 > #### EX) <br>
 > spring mvc jar가 애플리케이션에 추가될때, auto configure 하도록 판단. <br>
 >  -> spring mvc jar 가 classpath 가 있다면, Dispatcher Servlet을 자동 설정한다. (조건에 따라 자동 설정함)<br>
+> pom.xml  + Application.properties 
+
+~~java
+
+//@SpringBootApplication : Annotation의 조합 
+@Configuration
+@EnabledAutoConfiguration // 자동 설정 기능 활성화
+@ComponentScan
+public class Application {
+ ~~ 
+} 
+~~
+
 
 ###  2. DependencyManagement
 ###  3. EmbeddedServer 
