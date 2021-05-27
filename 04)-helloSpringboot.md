@@ -19,5 +19,12 @@
 
 ##  :clipboard: Spring Boot 3가지 특징
 ###  1. Auto Configuration 
+> 동일한 작업을 반복하는것을 자동화 한다. <br>
+> idea : Spring 이 자동으로 bean을 설정 <br> 
+> idea : customize 하게 설정이 필요할 수 도 있기 때문에, properties을 통해 cusomize한다. <br> 
+> #### EX) <br>
+> spring mvc jar가 애플리케이션에 추가될때, auto configure 하도록 판단. <br>
+>  -> spring mvc jar 가 classpath 가 있다면, Dispatcher Servlet을 자동 설정한다. (조건에 따라 자동 설정함)<br>
+
 ###  2. DependencyManagement
 ###  3. EmbeddedServer 
