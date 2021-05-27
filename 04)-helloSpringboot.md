@@ -1,4 +1,4 @@
-## Spring Boot 관련 개념 
+## :clipboard: Spring Boot 관련 개념 
 ### 1. Spring Boot 를 왜사용하는지?
 >  1) 생산성
 >  2) Time to Market - 적시에 출시하는게 중요하기 때문.
@@ -17,5 +17,5 @@
 > #### NO, Spring Boot가 Spring technologies를 활용 하는 것이다. 
 ![1](https://user-images.githubusercontent.com/55049159/119787099-ce341f80-bf0b-11eb-9b5c-30218740cbaf.PNG)
 
-##  스프링 부트 3가지 특징
+##  :clipboard: 스프링 부트 3가지 특징
 ###  1. Auto Configuration 
