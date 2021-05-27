@@ -49,5 +49,12 @@ public class Application {
     <artifactId>spring-boot-starter-web</artifactId>
 </dependency>
 ~~~
+> #### Added Dependencies
+>Spring - core, beans, context, aop <br>
+>Web MVC - (Spring MVC) <br>
+>Jackson - for JSON Binding <br>
+>Validation - Hibernate Validator, Validation API <br>
+>Embedded Servlet Container - Tomcat <br>
+>Logging - logback, slf4j <br>
 
 ###  3. EmbeddedServer 
