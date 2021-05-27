@@ -17,5 +17,7 @@
 > #### NO, Spring Boot가 Spring technologies를 활용 하는 것이다. 
 ![1](https://user-images.githubusercontent.com/55049159/119787099-ce341f80-bf0b-11eb-9b5c-30218740cbaf.PNG)
 
-##  :clipboard: 스프링 부트 3가지 특징
+##  :clipboard: Spring Boot 3가지 특징
 ###  1. Auto Configuration 
+###  2. DependencyManagement
+###  3. EmbeddedServer 
