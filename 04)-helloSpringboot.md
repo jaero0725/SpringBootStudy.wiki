@@ -64,5 +64,6 @@ public class Application {
 ###  3. EmbeddedServer 
 > main() 메서드가 시작되면, 내장서버를 실행시킨다. <br> 
 > 외부에 톰켓 서버에서 애플리케이션을 배포할 필요가 없다. <br>
-> 'war' 파일이 아닌 'jar' 로 패키징이 이루어진다.
+> 'war' 파일이 아닌 'jar' 로 패키징이 이루어진다.<br>
+
 ![image](https://user-images.githubusercontent.com/55049159/119793646-beb7d500-bf11-11eb-907e-a960f883a720.png)
