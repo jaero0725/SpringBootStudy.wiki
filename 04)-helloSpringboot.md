@@ -36,7 +36,7 @@ public class Application {
  ~~ 
 } 
 ~~~
-> #### @Conditional 
+> #### @Conditional :조건을 체크해서 설정함.
 ![image](https://user-images.githubusercontent.com/55049159/119791031-68499700-bf0f-11eb-85ed-fa4a6ad6c2f5.png)
 ###  2. DependencyManagement
 ###  3. EmbeddedServer 
