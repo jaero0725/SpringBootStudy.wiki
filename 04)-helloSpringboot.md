@@ -41,8 +41,11 @@ public class Application {
 > #### EX) 
 ![image](https://user-images.githubusercontent.com/55049159/119791612-ee65dd80-bf0f-11eb-80fc-5634d5a6538d.png)
 ![image](https://user-images.githubusercontent.com/55049159/119792151-6e8c4300-bf10-11eb-9a65-b741ff517060.png)
+
 ###  2. Easy DependencyManagement
 > #### Spring Boot Starter 
+
+![image](https://user-images.githubusercontent.com/55049159/119793418-887a5580-bf11-11eb-8075-e8850e23a9be.png)
 
 ~~~ xml
 <dependency>
@@ -50,7 +53,7 @@ public class Application {
     <artifactId>spring-boot-starter-web</artifactId>
 </dependency>
 ~~~
-> #### Added Dependencies : 자동적으로 Dependencies 에 추가됨. 
+> #### Added Dependencies : 자동적으로 Dependencies 에 추가 
 >Spring - core, beans, context, aop <br>
 >Web MVC - (Spring MVC) <br>
 >Jackson - for JSON Binding <br>
