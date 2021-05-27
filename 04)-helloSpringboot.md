@@ -17,7 +17,7 @@
 > #### NO, Spring Boot가 Spring technologies를 활용 하는 것이다. 
 ![1](https://user-images.githubusercontent.com/55049159/119787099-ce341f80-bf0b-11eb-9b5c-30218740cbaf.PNG)
 
-##  :clipboard: Spring Boot 3가지 특징
+##  :clipboard: Spring Boot 4가지 특징
 ###  1. Auto Configuration 
 > 동일한 작업을 반복하는것을 자동화 한다. <br>
 > idea : Spring 이 자동으로 bean을 설정 <br> 
@@ -67,3 +67,19 @@ public class Application {
 > 'war' 파일이 아닌 'jar' 로 패키징이 이루어진다.<br>
 
 ![image](https://user-images.githubusercontent.com/55049159/119793646-beb7d500-bf11-11eb-907e-a960f883a720.png)
+
+###  4. SpringBoot Actuator
+> 애플리케이션  monitoring , tracing <br> 
+> 어플리케이션을 서비스할때 중요하다.  <br>
+> REST endpoints 를 자동적으로 추가해준다. <br>
+> EX) /beans, /mappings <br>
+
+~~~ xml
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-actuator</artifactId>
+</dependency>
+~~~
+
+> default : /heath and /info 가 노출되어 있음. 
+> Endpoints are prefixed with : /actuator  -> /acutator/health 
