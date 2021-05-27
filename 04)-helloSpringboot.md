@@ -4,7 +4,7 @@
 >  2) Time to Market
 
 ### Spring Boot 의 장점?
-> 1) 수동적인 설정의 양을 최소화
+> 1) 수동적인 설정의 양을 최소화 <br>
 > auto-configuration - 관련된 클래스가 있음. <br>
 > props files & JAR classpath을 기반으로해서 자동으로 설정함.  
 > 2) Dependency conflicts를 해결 해준다. 
