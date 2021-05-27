@@ -15,3 +15,4 @@
 
 ### 3. Spring Boot 와 Spring MVC, Spring Rest를 대체하는것인가? 
 > #### NO, Spring Boot가 Spring technologies를 활용 하는 것이다. 
+![1](https://user-images.githubusercontent.com/55049159/119787099-ce341f80-bf0b-11eb-9b5c-30218740cbaf.PNG)
