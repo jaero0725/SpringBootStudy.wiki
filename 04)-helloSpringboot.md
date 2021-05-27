@@ -27,7 +27,7 @@
 >  -> spring mvc jar 가 classpath 가 있다면, Dispatcher Servlet을 자동 설정한다. (조건에 따라 자동 설정함)<br>
 > pom.xml  + Application.properties 
 
-~~java
+~~~java
 
 //@SpringBootApplication : Annotation의 조합 
 @Configuration
@@ -36,7 +36,7 @@
 public class Application {
  ~~ 
 } 
-~~
+~~~
 
 
 ###  2. DependencyManagement
