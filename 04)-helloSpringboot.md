@@ -41,5 +41,13 @@ public class Application {
 > #### EX) 
 ![image](https://user-images.githubusercontent.com/55049159/119791612-ee65dd80-bf0f-11eb-80fc-5634d5a6538d.png)
 ![image](https://user-images.githubusercontent.com/55049159/119792151-6e8c4300-bf10-11eb-9a65-b741ff517060.png)
-###  2. DependencyManagement
+###  2. Easy DependencyManagement
+> Spring Boot Starters 
+~~~ xml
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-web</artifactId>
+</dependency>
+~~~
+
 ###  3. EmbeddedServer 
