@@ -1,13 +1,13 @@
 # Spring Boot 관련 개념 
 ### Spring Boot 를 왜사용하는지?
-- 생산성
-- Time to Market
+>  1) 생산성
+>  2) Time to Market
 
 ### Spring Boot 의 장점?
-1) 수동적인 설정의 양을 최소화
+> 1) 수동적인 설정의 양을 최소화
 > auto-configuration - 관련된 클래스가 있음. <br>
 > props files & JAR classpath을 기반으로해서 자동으로 설정함.  
-2) Dependency conflicts를 해결 해준다. 
+> 2) Dependency conflicts를 해결 해준다. 
 > 라이브러리간의 버전 충돌이 발생 할 수 있는데 관련된걸 세팅 
-3) embedded server 제공 
+> 3) embedded server 제공 
 > 내장 서버를 가지고 있어서 빠르게 시작 할 수 있다. 
