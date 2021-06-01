@@ -1,7 +1,7 @@
 ## :clipboard: Spring Boot project 생성 방법
 ### 1. Spring Initializr 
 > 1)  http://start.spring.io <br>
->> : online Spring Boot application generator  (온라인으로 부트 페이지 만들기 가능) <br>
+> : online Spring Boot application generator  (온라인으로 부트 페이지 만들기 가능) <br>
 > 2) the zip file was downloaded <br>
 > 3) upzip the file <br>
 > 4) inport maven project into our IDE <br>
@@ -30,7 +30,7 @@
 > 부모가 설정해둔 값을 properties 에서 재정의가 가능한다. <br>
 > pluginManagement : plugin에 관한 설정 정보  <br>
 > 일반적으로 다 설정해놓은 것을 상속받아서 사용한다.  <br> 
-<br><br>
+
 
 ![image](https://user-images.githubusercontent.com/55049159/120262712-305a9f00-c2d5-11eb-9f98-95a3892212a3.png)
 >
