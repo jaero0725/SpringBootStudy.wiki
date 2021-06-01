@@ -17,7 +17,7 @@
 > static folder is used for serving web static content, all the html, css, js, etc <br>
 > templates folder is a place where you put all the thymeleaf templates  <br>
 
-> #### <span style="color:red">붉은 색</span>
+> #### <span style="color:red">주의사항</span>
 > JAR 파일로 패키징할때 /src/main/webapp 디렉토리를 사용하면 안된다. <br> 
 > 따라서 JAR파일로 generate 할때 ignore 된다. 
 
@@ -33,4 +33,4 @@
 
 
 ![image](https://user-images.githubusercontent.com/55049159/120262712-305a9f00-c2d5-11eb-9f98-95a3892212a3.png)
->
+> spring-boot-starter-web : 웹개발하는데 필요한 라이브러리, 설정 자동적으로 구축 
