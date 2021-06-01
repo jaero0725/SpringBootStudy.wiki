@@ -1,12 +1,12 @@
-## :clipboard: Spring Boot project 생성 방법
-### 1. Spring Initializr 
+## :clipboard: 1. Spring Boot project 생성 방법
+###  Spring Initializr 
 > 1)  http://start.spring.io <br>
 > : online Spring Boot application generator  (온라인으로 부트 페이지 만들기 가능) <br>
 > 2) the zip file was downloaded <br>
 > 3) upzip the file <br>
 > 4) inport maven project into our IDE <br>
 
-### 2. Using Intellij IDEA
+###  Using Intellij IDEA
 > you can create a Spring Boot project from Intellij IDEA by selecting File  <br>
 > new -> project -> spring Initializr <br>
 
@@ -21,7 +21,7 @@
 > JAR 파일로 패키징할때 /src/main/webapp 디렉토리를 사용하면 안된다. <br> 
 > 따라서 JAR파일로 generate 할때 ignore 된다. 
 
-## :clipboard: Looking at SpringBoot Project (pom.xml)
+## :clipboard: 2. Looking at SpringBoot Project (pom.xml)
 ![image](https://user-images.githubusercontent.com/55049159/120262638-030df100-c2d5-11eb-9db1-04d9564e92d8.png)
 > pom.xml 자체가 계층 구조로 이루어져있다. <br>
 > spring-boot-starter-parent : ctrl + 마우스클릭 -> 들어가짐 <br>
@@ -44,3 +44,13 @@
 
 ![image](https://user-images.githubusercontent.com/55049159/120265546-43706d80-c2db-11eb-9dbb-7cd2991e9ad7.png)
 > repackage 해서, Fat jar 가 만들어짐 - spring-boot와 관계된 jar 파일  
+
+## :clipboard: 3. Application entryPoint Class 
+
+![image](https://user-images.githubusercontent.com/55049159/120266488-f8eff080-c2dc-11eb-98a3-f2e50e5a65c5.png)
+
+@SpringBootApplication annotation is a composed annotation
+@EnableAutoConfiguration enables SpringBoot’s auto-configuration support
+@ComponentScan enables component scanning of current package
+     Also recursively scans sub-packages 
+@Configuration indicates that this class is a Spring configuration class. 
