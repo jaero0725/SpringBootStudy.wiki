@@ -17,7 +17,7 @@
 > static folder is used for serving web static content, all the html, css, js, etc <br>
 > templates folder is a place where you put all the thymeleaf templates  <br>
 
-> #### 주의사항 <br>
+> #### <a>주의사항</a> <br>
 > JAR 파일로 패키징할때 /src/main/webapp 디렉토리를 사용하면 안된다. <br> 
 > 따라서 JAR파일로 generate 할때 ignore 된다. 
 
