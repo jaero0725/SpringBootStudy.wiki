@@ -9,3 +9,8 @@
 - 따라서 method 2 을 사용하면 편리해진다. 
 - @ConfigurateionProperties(prefix="~") 
 ![image](https://user-images.githubusercontent.com/55049159/120281865-71ae7700-c2f4-11eb-9c88-866b63342def.png)
+
+
+
+## 참고
+https://www.baeldung.com/intellij-resolve-spring-boot-configuration-properties
