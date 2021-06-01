@@ -39,3 +39,8 @@
 > The Spring Boot Maven Plugin provides Spring Boot support in Maven, letting you <br> 
 > 1) package executable jar or war archives  <br> 
 > 2) run spring boot applications <br> 
+
+> Fat jar를 만든다. (기존 JAR에 각종 의존성, tomcat이 들어감) 
+
+![image](https://user-images.githubusercontent.com/55049159/120265546-43706d80-c2db-11eb-9dbb-7cd2991e9ad7.png)
+> repackage 해서, Fat jar 가 만들어짐 - spring-boot와 관계된 jar 파일  
