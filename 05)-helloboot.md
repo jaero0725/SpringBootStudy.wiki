@@ -103,3 +103,4 @@
 - It uses Java data to replace the positions marked on the Thymeleaf Template 
 - 데이터와 틀을 컴비네이션해서 view를 만든다. 
 
+## :clipboard: 7. Application Properties  
