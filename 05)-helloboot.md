@@ -59,3 +59,9 @@
 - NONE : the application should not run as a web application and should not start an embedded web server
 - REACTIVE : the application should run as a reactive web application and should start an embedded reactive web server
 - SERVLET : the application should run as a servlet-based web application and should start an embedded servlet web server
+- default : 라이브러리를 확인하고 설정 
+
+## :clipboard: 4. More on Component Scanning 
+![image](https://user-images.githubusercontent.com/55049159/120267897-d57a7500-c2df-11eb-9208-9a5a929189a3.png)
+- 모든 패키지를 를 root 패키지에 넣으면 default scanning 으로 괜찮지만,
+- 다른곳에 있는 패키지를 빈 등록 하고 싶다면, 구체적으로 어떤 패키지가 있는지 명시해줘야 한다. 
