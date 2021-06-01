@@ -11,3 +11,8 @@
 > new -> project -> spring Initializr <br>
 
 ## :clipboard: Spring Boot project 구조
+![image](https://user-images.githubusercontent.com/55049159/120262239-664b5380-c2d4-11eb-83b3-43f154c0a861.png)
+![image](https://user-images.githubusercontent.com/55049159/120262268-6ea38e80-c2d4-11eb-8d49-95827f107558.png)
+
+> static folder is used for serving web static content, all the html, css, js, etc <br>
+> templates folder is a place where you put all the thymeleaf templates  <br>
