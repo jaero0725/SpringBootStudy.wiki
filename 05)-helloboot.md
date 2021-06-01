@@ -76,12 +76,12 @@
 
 - Simply add the dependency to your POM file
 
-~~xml
+~~~xml
 <dependency>
  <groupId>org.springframework.boot</groupId>
  <artifactId>spring-boot-devtools</artifactId>
 </dependency>
-~~
+~~~
 
 - In Eclipse or STS, as soon as you change the classpath resources and save them, devtools will restart the server
 - In Intellij IDEA, you need to run Make Project to trigger a restart
