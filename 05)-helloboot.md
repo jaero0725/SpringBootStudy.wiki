@@ -34,3 +34,8 @@
 
 ![image](https://user-images.githubusercontent.com/55049159/120262712-305a9f00-c2d5-11eb-9f98-95a3892212a3.png)
 > spring-boot-starter-web : 웹개발하는데 필요한 라이브러리, 설정 자동적으로 구축 
+
+![image](https://user-images.githubusercontent.com/55049159/120265281-a281b280-c2da-11eb-8bd0-19eb2178dae3.png)
+> The Spring Boot Maven Plugin provides Spring Boot support in Maven, letting you <br> 
+> 1) package executable jar or war archives  <br> 
+> 2) run spring boot applications <br> 
