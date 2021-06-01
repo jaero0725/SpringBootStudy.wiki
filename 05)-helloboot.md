@@ -49,8 +49,8 @@
 
 ![image](https://user-images.githubusercontent.com/55049159/120266488-f8eff080-c2dc-11eb-98a3-f2e50e5a65c5.png)
 
-@SpringBootApplication annotation is a composed annotation
-@EnableAutoConfiguration enables SpringBoot’s auto-configuration support
-@ComponentScan enables component scanning of current package
-     Also recursively scans sub-packages 
-@Configuration indicates that this class is a Spring configuration class. 
+> @SpringBootApplication annotation is a composed annotation <br> 
+> @EnableAutoConfiguration enables SpringBoot’s auto-configuration support <br> 
+> @ComponentScan enables component scanning of current package <br>  
+     Also recursively scans sub-packages <br>  
+>@Configuration indicates that this class is a Spring configuration class. <br>  
