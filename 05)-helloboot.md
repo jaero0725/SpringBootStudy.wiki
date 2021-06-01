@@ -10,7 +10,7 @@
 > you can create a Spring Boot project from Intellij IDEA by selecting File  <br>
 > new -> project -> spring Initializr <br>
 
-## :clipboard: Spring Boot project 구조
+## :clipboard: Spring Boot project Structure
 ![image](https://user-images.githubusercontent.com/55049159/120262239-664b5380-c2d4-11eb-83b3-43f154c0a861.png)
 ![image](https://user-images.githubusercontent.com/55049159/120262268-6ea38e80-c2d4-11eb-8d49-95827f107558.png)
 
