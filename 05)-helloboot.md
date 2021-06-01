@@ -52,5 +52,10 @@
 > @SpringBootApplication annotation is a composed annotation <br> 
 > @EnableAutoConfiguration enables SpringBoot’s auto-configuration support <br> 
 > @ComponentScan enables component scanning of current package <br>  
-     Also recursively scans sub-packages <br>  
->@Configuration indicates that this class is a Spring configuration class. <br>  
+> Also recursively scans sub-packages <br>  
+> @Configuration indicates that this class is a Spring configuration class. <br>  
+
+#### WebApplicationType 
+- NONE : the application should not run as a web application and should not start an embedded web server
+- REACTIVE : the application should run as a reactive web application and should start an embedded reactive web server
+- SERVLET : the application should run as a servlet-based web application and should start an embedded servlet web server
