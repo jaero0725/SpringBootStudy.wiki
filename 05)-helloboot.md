@@ -75,7 +75,8 @@
 - 코드가 업데이트 되면, 자동적으로 애플리케이션을 restart해준다. 
 
 - Simply add the dependency to your POM file
-~~ xml
+
+~~xml
 <dependency>
  <groupId>org.springframework.boot</groupId>
  <artifactId>spring-boot-devtools</artifactId>
