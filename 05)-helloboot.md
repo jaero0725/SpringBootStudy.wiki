@@ -20,3 +20,11 @@
 > #### 주의사항 <br>
 > JAR 파일로 패키징할때 /src/main/webapp 디렉토리를 사용하면 안된다. <br> 
 > 따라서 JAR파일로 generate 할때 ignore 된다. 
+
+## :clipboard: Looking at SpringBoot Project (pom.xml)
+![image](https://user-images.githubusercontent.com/55049159/120262638-030df100-c2d5-11eb-9db1-04d9564e92d8.png)
+> pom.xml 자체가 계층 구조로 이루어져있다. <br>
+> spring-boot-starter-parent  : ctrl + 마우스클릭 -> 들어가짐 <br>
+
+![image](https://user-images.githubusercontent.com/55049159/120262712-305a9f00-c2d5-11eb-9f98-95a3892212a3.png)
+>
