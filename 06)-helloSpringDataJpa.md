@@ -1,7 +1,7 @@
 
 ## :clipboard: Spring Data JPA
 
-#### 4. Query Method
+### 4. Query Method
 
 - id를 기반으로 해서 조회하기 보다는, 검색을 통해서 조회할 경우가 있다.
 - 그 부분에 대해서는 추가적으로 구현해야 한다.
