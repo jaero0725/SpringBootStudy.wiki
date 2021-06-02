@@ -155,3 +155,31 @@ public void testFindByTitleContaining() {
       }
 }
 ~~~
+
+### 5. @Query Annotation 
+- method 이름이 너무 복잡하거나, 직접 쿼리를 명시적으로 설정하고자 할때 사용한다. 
+
+~~~java
+@Query("select u from User u where u.email=?1 and u.password=?2 and u.enabled=true") 
+User findByEmailAndPassword(String email, String password); 
+~~~
+### @Query : JPQL 
+#### 1) Positional parameter binding 
+
+~~~java
+public interface BoardRepository extends JpaRepositoty<Board, Long> {
+    //entity와 필드네임 대소문자를 신경쓴다.
+    @Query(“SELECT b From Board b “
+                + “WHERE b.title like %?1% ORDER BY b.seq DESC”)
+
+    List<Board> queryAnnotationTest1(String searchKeyword);
+}
+~~~
+
+#### 2) Named Parameter binding 
+
+~~~java
+@Query("select u from User u where u.email=?1 and u.password=?2 and u.enabled=true") 
+User findByEmailAndPassword(String email, String password); 
+~~~
+
