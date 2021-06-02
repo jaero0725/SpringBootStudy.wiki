@@ -67,3 +67,13 @@ public class WebConfig implements WebMvcConfigurer{
 
 ###
 ![image](https://user-images.githubusercontent.com/55049159/120483214-d947ed80-c3ec-11eb-8a49-70d62695ee14.png)
+
+
+### Security 동작방식
+![image](https://user-images.githubusercontent.com/55049159/120506988-64cb7980-c401-11eb-9f7f-db3787ee0c41.png)
+- username, password request를 보내면, AuthenticationFilter가 받는다.
+- AuthenticationFilter가 토큰을 만들고, 토큰 값을 AuthenticationManager로 보냄.
+- AuthenticationManager의 구현체라고 볼 수 있는 AuthenticationProvider에게 온다. 
+- AuthenticationProvider는 PasswordEncoder를 통해 Hashed password 값을 만든다.
+- UserDetailsService에서 loadUserByUsername()을 호출하여 UserDetails를 가져온다. 
+- 모든 정보를 SecurtiyContext안의 Authentication에 저장한다. 
