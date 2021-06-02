@@ -53,3 +53,17 @@ public class WebConfig implements WebMvcConfigurer{
 }
 
 ~~~
+
+### Configure Spring Security 
+#### 1) Role-base access control using a database
+ - User JPA Entity, Role JPA Entity (M:N mapping)
+ - Spring Data JPA repository for the User, Role entities
+
+#### 2) UserDetailsService to get UserDetails from database
+ - loadUserByUsername()
+
+#### 3) Cusomized Spring Security Configuration 
+ - Authentication, Authorization 
+
+
+![image](https://user-images.githubusercontent.com/55049159/120483214-d947ed80-c3ec-11eb-8a49-70d62695ee14.png)
