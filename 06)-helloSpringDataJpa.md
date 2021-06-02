@@ -1,5 +1,25 @@
 
 ## :clipboard: Spring Data JPA
+### 1. Creating DAO 
+#### 문제
+- 다른 entity 를 만들때 유사한 코드의 반복. 
+- DAO 패턴이 같다는 점. 
+- 코드의 반복
+![image](https://user-images.githubusercontent.com/55049159/120432099-628efe00-c3b4-11eb-8f71-55ed44fcf39d.png)
+- entity type , primary key만 바꿔주면 다른 entity 도 다를 것이 없다.
+
+### 2. Spring Data JPA
+#### 장점 
+- 틀에 박혀있는 DAO code를 최소화, 
+- DAO를 실제로 만들어줄 필요가 없다
+
+#### 제공되는 인터페이스
+
+![image](https://user-images.githubusercontent.com/55049159/120432353-c9141c00-c3b4-11eb-9875-c28ba09bfb8d.png)
+- Spring DATA JPA 는 repository interfaces 를 제공한다.
+- 1) CrudRepository
+- 2) PagingAndSortingRepository
+- 3) JpaRepository
 
 ### 4. Query Method
 
@@ -12,4 +32,5 @@ ex)
 - User findByEmail(String email), 이메일을 기준으로 조회하는 메서드 
  내부적으로 SQL 자동적으로 만들어진다. 이름을 바탕으로 메서드를 자동으로 만들어준다는점. 
 - User findByEmailAndPassword(String email, String password) 도 마찬가지로 만들어준다. 
+- return 타입이 하나 이상이면, List <T> or Page <T>
  
