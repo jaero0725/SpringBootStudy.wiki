@@ -86,3 +86,28 @@ public class WebConfig implements WebMvcConfigurer{
 - The loadUserByUsername method returns a UserDetail object, which is also an interface and contains some methods for describing user information
 
 - Spring Security provides an out-of-the box implementation of org.springframework.security.core.userdetails.User
+
+~~~java
+
+@Service
+@Transactional
+public class CustomUserDetailsService implements UserDetailsService
+{
+    @Autowired
+    private UserRepository userRepository;
+
+    @Override
+    public UserDetails loadUserByUsername(String userName)
+            throws UsernameNotFoundException {
+
+        User user = userRepository.findByEmail(userName)
+                .orElseThrow(() -> new UsernameNotFoundException("Email: " + userName + " not found"));
+
+        return new org.springframework.security.core.userdetails.User(user.getEmail(),
+                user.getPassword(), getAuthorities(user));
+    }
+    …
+}
+
+~~~
+
