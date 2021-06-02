@@ -50,7 +50,6 @@ ex)
 
 ### 예시
 #### 1) 다수개의 조건 기술, 게시판에서 title 혹은 content에서 특정 단어가 포함된 글 목록 조회
-
 ~~~java
 
 public interface BoardRepository extends JpaRepositoty<Board, Long> {
@@ -76,4 +75,52 @@ public class QueryMethodTest {
        for(Board board: boardList) {  System.out.println(“” + board.toString() ); 
     }
 }
+~~~
+
+#### 2) Pagination, 게시판에서 title변수에 “한성대” 라는 검색어가 포함된 게시글 목록 검색 페이지 단위로 조회
+~~~java
+
+public interface BoardRepository  extends JpaRepositoty<Board, Long> {
+
+    List<Board> findByTitleContaining(String searchKeyword, Pageable paging);
+}
+
+~~~
+
+~~~java
+
+@Test
+public void testFindByTitleContaining() {
+    
+      Pageable paging = PageRequest.of(0, 5);
+      List<Board> boardList= repo.findByTitleContaining(“한성대”, paging);
+
+for(Board board: boardList) {
+	System.out.println(“->” + board.toString() );
+    }
+}
+~~~
+
+#### 2) Pagination and Sort, 게시판에서 title변수에 “한성대”이라는 검색어가 포함된 게시글 목록 검색 “seq” 변수에 따라 내림 차순으로 정렬
+~~~java
+
+public interface BoardRepository extends JpaRepositoty<Board, Long> {
+
+    List<Board> findByTitleContaining(String searchKeyword, Pageable paging);
+}
+
+~~~
+
+~~~java
+
+@Test
+public void testFindByTitleContaining( ) {
+
+     Pageable paging = PageRequest.of(0,5, Sort.Direction.DESC, “seq”);
+     List<Board> boardList= repo.findByTitleContaining(“한성대”, paging);
+
+    for(Board board: boardList) {
+	System.out.println(“->” + board.toString() );
+}
+
 ~~~
