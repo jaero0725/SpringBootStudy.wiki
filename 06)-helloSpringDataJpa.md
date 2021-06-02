@@ -35,10 +35,12 @@ ex)
 - return 타입이 하나 이상이면, List <T> or Page <T>
 
 <br>
+
 ![image](https://user-images.githubusercontent.com/55049159/120432522-01b3f580-c3b5-11eb-9775-4f08c5160947.png)
 - find By + 변수이름  으로 넣어 주면 자동생성된다.
 
 <br>
+
 #### 참조 
 ![image](https://user-images.githubusercontent.com/55049159/120432603-2019f100-c3b5-11eb-98ed-cf0ca71ac172.png)
 - 키워드를 사용
