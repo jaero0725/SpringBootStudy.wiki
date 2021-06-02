@@ -78,6 +78,7 @@ public class WebConfig implements WebMvcConfigurer{
 - UserDetailsService에서 loadUserByUsername()을 호출하여 UserDetails를 가져온다. 
 - 모든 정보를 SecurtiyContext안의 Authentication에 저장한다. 
 
+#### UserDetailService Interface
 - The AuthenticationProvider uses UserDetailsService interface to load details about the user during authentication
 
 - The UserDetailsService interface has one method named loadUserByUsername() which can be overridden to customize the process of finding the user
