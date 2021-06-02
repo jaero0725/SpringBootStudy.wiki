@@ -33,3 +33,23 @@ spring.security.user.name=alice
 spring.security.user.password=alicepw
 spring.security.user.roles=USER, ADMIN
 ~~~
+
+### Configure Spring MVC
+- compact 하게 넣어줄 수 있다. 
+
+~~~java
+
+@Configuration
+public class WebConfig implements WebMvcConfigurer{
+ @Override
+ public void addViewControllers(ViewControllerRegistry registry){
+   registry.addViewController("/").setViewName("home");
+ }
+
+ @Bean
+ public SpringSecurityDialect securityDialect() {
+   return new SpringSecurityDialect();
+ }
+}
+
+~~~
