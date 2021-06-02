@@ -171,15 +171,44 @@ public interface BoardRepository extends JpaRepositoty<Board, Long> {
     //entity와 필드네임 대소문자를 신경쓴다.
     @Query(“SELECT b From Board b “
                 + “WHERE b.title like %?1% ORDER BY b.seq DESC”)
-
     List<Board> queryAnnotationTest1(String searchKeyword);
+}
+~~~
+
+~~~java
+@Test
+Public void QueryAnnotationTest() {
+
+     List<Board> boardList=repo.queryAnnotationTest1(“한성대”);
+
+     for(Board board: boardList) {
+	System.out.println(“->” + board.toString() );
+     }
 }
 ~~~
 
 #### 2) Named Parameter binding 
 
 ~~~java
-@Query("select u from User u where u.email=?1 and u.password=?2 and u.enabled=true") 
-User findByEmailAndPassword(String email, String password); 
+//이름을 기반해서 넣는다.
+public interface BoardRepository extends CrudRepositoty<Board, Long> {
+
+    @Query(“SELECT b From Board b WHERE b.title like %:searchKeyWord% “
+         + “ORDER BY b.seq DESC”)
+    List<Board> queryAnnotationTest1(@Param(“searchKeyword”)String searchKeyword);
+}
 ~~~
 
+### @Query : native
+
+~~~java
+
+public interface BoardRepository extends JpaRepositoty<Board, Long> {
+
+    @Query(value=“select seq, title from board “
+                + “where title like ‘%’ || ?1 ‘%’ “
+ 	   + “order by seq dec”, nativeQuery=true);
+
+    List<Object[]> queryAnnotationTest2(String searchKeyword);
+}
+~~~
