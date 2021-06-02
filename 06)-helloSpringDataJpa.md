@@ -151,7 +151,7 @@ public void testFindByTitleContaining() {
       List<Board> boardList=pageInfo.getContent();
 
       for(Board board: boardList) {
-	     System.out.println(“” + board.toString() );
+	     System.out.println(“->” + board.toString() );
       }
 }
 ~~~
