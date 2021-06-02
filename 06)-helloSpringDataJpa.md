@@ -72,7 +72,7 @@ public class QueryMethodTest {
 
        List<Board> boardList = repo.findByTitleContainingOrContentContaining(“17”, “17”);
 
-       for(Board board: boardList) {  System.out.println(“” + board.toString() ); 
+       for(Board board: boardList) {  System.out.println(“” + board.toString() )}; 
     }
 }
 ~~~
@@ -95,13 +95,13 @@ public void testFindByTitleContaining() {
       Pageable paging = PageRequest.of(0, 5);
       List<Board> boardList= repo.findByTitleContaining(“한성대”, paging);
 
-for(Board board: boardList) {
+      for(Board board: boardList) {
 	System.out.println(“->” + board.toString() );
-    }
+      }
 }
 ~~~
 
-#### 2) Pagination and Sort, 게시판에서 title변수에 “한성대”이라는 검색어가 포함된 게시글 목록 검색 “seq” 변수에 따라 내림 차순으로 정렬
+#### 3) Pagination and Sort, 게시판에서 title변수에 “한성대”이라는 검색어가 포함된 게시글 목록 검색 “seq” 변수에 따라 내림 차순으로 정렬
 ~~~java
 
 public interface BoardRepository extends JpaRepositoty<Board, Long> {
@@ -123,4 +123,35 @@ public void testFindByTitleContaining( ) {
 	System.out.println(“->” + board.toString() );
 }
 
+~~~
+
+#### 5) Return Type: List<T> -> Page<T> , Page<T> 객체는 페이징 처리할 때 다양한 정보를 추가로 제공
+
+~~~java
+
+public interface BoardRepository  extends CrudRepositoty<Board, Long> {
+
+    Page<Board> findByTitleContaining(String searchKeyword, Pageable paging);
+}
+
+~~~
+
+~~~java
+
+@Test
+public void testFindByTitleContaining() {
+
+      Pageable paging = PageRequest.of(0,5, Sort.Direction.DESC, “seq”);
+      Page<Board> pageInfo= repo.findByTitleContaining(“한성대”, paging);
+
+      System.out.println(“Page size: ”    + pageInfo.getSize() );
+      System.out.println(“Total Pages: ” + pageInfo.getTotalPages() );
+      System.out.println(“Total Count: ” + pageInfo.getTotalElements() );
+
+      List<Board> boardList=pageInfo.getContent();
+
+      for(Board board: boardList) {
+	     System.out.println(“” + board.toString() );
+      }
+}
 ~~~
