@@ -21,3 +21,8 @@
 <artifactId>spring-boot-starter-security</artifactId>
 </dependency>
 ~~~ 
+
+- 기본적인 설정이 깔림
+- AuthenticationManager bean을 등록 -> in-memory 에 user라는 single user를 자동으로 생성 
+- static resources를 ignore 한다. ex) /css** , /js/**, ...
+- CSRF, XSS, caching 등을 활성화 시킨다. 
