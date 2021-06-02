@@ -59,3 +59,21 @@ public interface BoardRepository extends JpaRepositoty<Board, Long> {
 }
 
 ~~~
+
+~~~java
+
+@SpringBootTest
+public class QueryMethodTest {
+
+    @Autowired
+    private BoardRepository repo;
+
+    @Test
+    public void testFindByTitleContainingOrContentContaining() {
+
+       List<Board> boardList = repo.findByTitleContainingOrContentContaining(“17”, “17”);
+
+       for(Board board: boardList) {  System.out.println(“” + board.toString() ); 
+    }
+}
+~~~
