@@ -43,5 +43,19 @@ ex)
 
 #### 참조 
 ![image](https://user-images.githubusercontent.com/55049159/120432603-2019f100-c3b5-11eb-98ed-cf0ca71ac172.png)
-- 키워드를 사용
-- 검색할때 참조  
+- 키워드를 사용, 검색할때 참조  
+
+#### JPA vs Spring Data JPA 
+![image](https://user-images.githubusercontent.com/55049159/120432925-93236780-c3b5-11eb-9a54-f46a7afbab60.png)
+
+### 예시
+#### 1) 다수개의 조건 기술, 게시판에서 title 혹은 content에서 특정 단어가 포함된 글 목록 조회
+
+~~~java
+
+public interface BoardRepository extends JpaRepositoty<Board, Long> {
+
+    List<Board> findByTitleContainingOrContentContaining(String title, String content);
+}
+
+~~~
