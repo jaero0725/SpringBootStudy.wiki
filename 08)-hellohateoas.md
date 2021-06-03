@@ -1,4 +1,4 @@
-> # 📋 HATEOAS
+> # 📋 Hypermedia Driven RESTful Web Services - Spring HATEOAS
 
 ## 💡 Introduction 
 ### ❓ Question 
