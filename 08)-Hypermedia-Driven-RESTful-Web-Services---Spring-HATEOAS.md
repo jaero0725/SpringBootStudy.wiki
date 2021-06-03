@@ -36,7 +36,7 @@
 <hr>
 
 ### ✅  HATEOAS 란? 
-####  REST API 에서, HATEOAS는 응답으로서 Hypermedia를 보내주는데 HATEOAS는 데이터 정보 뿐 아니라, 연관된 정보도 함께 링크에 넣어서 보내준다. 
+- REST API 에서, HATEOAS는 응답으로서 Hypermedia를 보내주는데 HATEOAS는 데이터 정보 뿐 아니라, 연관된 정보도 함께 링크에 넣어서 보내준다. 
 - HATEOAS principle client에게 the next potential steps에 대한 관련된 정보를 줘야 한다는 점. 
 
 ### ✅  HATEOAS 목적? 
@@ -45,3 +45,7 @@
 - 서버를 고치면, 클라이언트가 변경되는 경우를 막음. 
 - url이 변경되어도, client입장에서 이름을 통해 접근하기 때문에 클라이언트에서 영향이 없다.  
 
+### HAL(Hypertext Application Language) Model
+
+![image](https://user-images.githubusercontent.com/55049159/120600176-6b9ad080-c483-11eb-86fc-5e1a3d67a26e.png)
+-  Links : relation / href 
