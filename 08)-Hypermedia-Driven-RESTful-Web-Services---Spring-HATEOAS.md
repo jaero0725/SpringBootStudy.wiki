@@ -28,4 +28,5 @@
 2) direct_movies : 링크를 쫓아가면, 이 감독이 만든 링크로 이동
 3) directors : 모든 감독에 대한 List 링크로 이동 
 
-### ✅   REST API 에서, HATEOAS는 응답으로서 Hypermedia를 보내는데, Hypermedia는 데이터 정보 뿐 아니라, 연관된 정보도 함께 링크에 넣어서 보내준다. 
+### ✅  HATEOAS란? 
+####  REST API 에서, HATEOAS는 응답으로서 Hypermedia를 보내는데, Hypermedia는 데이터 정보 뿐 아니라, 연관된 정보도 함께 링크에 넣어서 보내준다. 
