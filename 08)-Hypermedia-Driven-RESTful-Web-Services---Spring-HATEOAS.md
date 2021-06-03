@@ -1,4 +1,4 @@
-# 📋 HATEOAS
+> # 📋 HATEOAS
 
 ## 💡 Introduction 
 ### ❓ Question 
@@ -22,3 +22,10 @@
 - Hypermedia As The Engine Of Application State
 - One of the constraints of the REST architecture
   ![image](https://user-images.githubusercontent.com/55049159/120597953-a818fd00-c480-11eb-9254-8d1dedce5e7d.png)
+- Data content, Links 로 구분  
+- level 2 에서는 Data content 까지만..
+1) self : 이자체
+2) direct_movies : 링크를 쫓아가면, 이 감독이 만든 링크로 이동
+3) directors : 모든 감독에 대한 List 링크로 이동 
+
+### ✅   REST API 에서, HATEOAS는 응답으로서 Hypermedia를 보내는데, Hypermedia는 데이터 정보 뿐 아니라, 연관된 정보도 함께 링크에 넣어서 보내준다. 
