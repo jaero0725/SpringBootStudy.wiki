@@ -21,6 +21,11 @@
 ## 💡 What is HATEOAS?
 - Hypermedia As The Engine Of Application State
 - One of the constraints of the REST architecture
+- Server response in the form of JSON+HAL
+- Such a resource consists of two parts: 
+1) data
+2) links to actions that are possible to be performed 
+   on a given resource
   ![image](https://user-images.githubusercontent.com/55049159/120597953-a818fd00-c480-11eb-9254-8d1dedce5e7d.png)
 - Data content, Links 로 구분  
 - level 2 에서는 Data content 까지만..
@@ -29,4 +34,7 @@
 3) directors : 모든 감독에 대한 List 링크로 이동 
 
 ### ✅  HATEOAS란? 
-####  REST API 에서, HATEOAS는 응답으로서 Hypermedia를 보내는데, Hypermedia는 데이터 정보 뿐 아니라, 연관된 정보도 함께 링크에 넣어서 보내준다. 
+####  REST API 에서, HATEOAS는 응답으로서 Hypermedia를 보내주는데 HATEOAS는 데이터 정보 뿐 아니라, 연관된 정보도 함께 링크에 넣어서 보내준다. 
+
+<br><br>
+
