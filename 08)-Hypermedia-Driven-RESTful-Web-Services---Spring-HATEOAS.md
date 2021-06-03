@@ -33,8 +33,13 @@
 2) direct_movies : 링크를 쫓아가면, 이 감독이 만든 링크로 이동
 3) directors : 모든 감독에 대한 List 링크로 이동 
 
-### ✅  HATEOAS란? 
+### ✅  HATEOAS 란? 
 ####  REST API 에서, HATEOAS는 응답으로서 Hypermedia를 보내주는데 HATEOAS는 데이터 정보 뿐 아니라, 연관된 정보도 함께 링크에 넣어서 보내준다. 
-
-<br><br>
+- HATEOAS principle client에게 the next potential steps에 대한 관련된 정보를 줘야 한다는 점. 
+<br>
+### ✅  HATEOAS 목적? 
+- 높은 수준에서 클라이언트, 서버를 분리시키기 위함.
+- 분리시킴으로써 각각 독립적으로 진화할 수 있도록 함.
+- 서버를 고치면, 클라이언트가 변경되는 경우를 막음. 
+- url이 변경되어도, client입장에서 이름을 통해 접근하기 때문에 클라이언트에서 영향이 없다.  
 
