@@ -37,6 +37,7 @@
 ####  REST API 에서, HATEOAS는 응답으로서 Hypermedia를 보내주는데 HATEOAS는 데이터 정보 뿐 아니라, 연관된 정보도 함께 링크에 넣어서 보내준다. 
 - HATEOAS principle client에게 the next potential steps에 대한 관련된 정보를 줘야 한다는 점. 
 <br>
+
 ### ✅  HATEOAS 목적? 
 - 높은 수준에서 클라이언트, 서버를 분리시키기 위함.
 - 분리시킴으로써 각각 독립적으로 진화할 수 있도록 함.
