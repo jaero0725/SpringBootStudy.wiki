@@ -1,4 +1,4 @@
-|Example|
+|Example|||
 |------|---|---|
 |GET|/api/users|returns a lis of users|
 |GET|/api/users/1|returns the user with ID 1|
