@@ -1,4 +1,4 @@
-📋 RESTful api example
+📋 ****RESTful api example
 
 |HTTP method|uri|description|
 |------|---|---|
@@ -8,3 +8,5 @@
 |PUT|/api/users/3|updates the user with ID 3|
 |DELETE|/api/users/4|deletes the user with ID 4|
 |DELETE|/api/users|deletes all the users|
+
+**uri로 자원을 식별, HTTP 메서드로 CRUD 실행.**
