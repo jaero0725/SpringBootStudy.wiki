@@ -14,7 +14,9 @@
 > - hibernate.cfg.xml
 > - *.hbm.xml class mappings : 객체와 테이블 사이에 매핑을 하는 부분
  
-<img src="https://user-images.githubusercontent.com/55049159/111074758-ef4dbc80-8527-11eb-8d0a-220adfd652b7.png" width="400" heigth="600">
+
+
+<img src="https://user-images.githubusercontent.com/55049159/156874372-fb109075-536b-441d-9e84-6bf8ccd20894.png" width="400" heigth="600">
 
 > ### 1) Configuration 
 > - Hibernate Config (설정정보) : hibernate.cfg.xml 을 읽음 
