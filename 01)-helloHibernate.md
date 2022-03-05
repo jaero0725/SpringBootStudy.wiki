@@ -16,9 +16,14 @@
  
 <img src="https://user-images.githubusercontent.com/55049159/111074758-ef4dbc80-8527-11eb-8d0a-220adfd652b7.png" width="700" heigth="400">
 
-> ### configuration 
+> ### 1) Configuration 
 > - Hibernate Config (설정정보) : hibernate.cfg.xml 을 읽음 
 > - Hibernate Mapping (매핑정보) : *.hbm.xml class mappings 을 읽음 
+
+> ### 2) SessionFactory
+> - Configuration에서 SessionFactory를 만든다. (singleton)
+> - SessionFactory에서 Session을 만들고 이 세션이 JDBC를 사용하여 Database에 접근을 한다. 
+> - Transaction도 Session에서 만들어준다. 
 
 # (1) Hibernate-introduction
 ## Ex. Spring 없이 Java Application을 이용해서 Hibernate 사용 
