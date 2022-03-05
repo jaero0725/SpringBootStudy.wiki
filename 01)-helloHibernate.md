@@ -38,9 +38,16 @@
 > - entity classes 에 대해 crud 를 제공해준다. 
 > - hibernate에서 cache를 사용, 한꺼번에 모아서 저장하는 방식을 사용한다. (퍼포먼스에 영향)
 
+## Object states 
+
+
 <img src="https://user-images.githubusercontent.com/55049159/156874372-fb109075-536b-441d-9e84-6bf8ccd20894.png" width="800" heigth="600">
 
+> 1) Transient
+> 2) Persistent
+> 3) Detached 
 
+>- Instances of entity classes may exist in one of the follwing three states
 
 # (1) Hibernate-introduction
 ## Ex. Spring 없이 Java Application을 이용해서 Hibernate 사용 
