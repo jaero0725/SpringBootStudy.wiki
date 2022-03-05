@@ -16,7 +16,7 @@
  
 <img src="https://user-images.githubusercontent.com/55049159/111074758-ef4dbc80-8527-11eb-8d0a-220adfd652b7.png" width="700" heigth="400">
 
-> - configuration 
+> ### configuration 
 > - Hibernate Config (설정정보) : hibernate.cfg.xml 을 읽음 
 > - Hibernate Mapping (매핑정보) : *.hbm.xml class mappings 을 읽음 
 
