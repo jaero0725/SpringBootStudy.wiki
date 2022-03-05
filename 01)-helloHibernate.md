@@ -36,9 +36,8 @@
 > - thread safe 하지 않기 때문에 오랫동안 열어 두지 않는다.
 > - entity classes 에 대해 crud 를 제공해준다. 
 > - hibernate에서 cache를 사용, 한꺼번에 모아서 저장하는 방식을 사용한다. (퍼포먼스에 영향)
-  
 
-<img src="hhttps://user-images.githubusercontent.com/55049159/156874338-746e1169-6204-4bcb-9004-9fda3230d95c.pngg" width="700" heigth="400">
+<img src="https://user-images.githubusercontent.com/55049159/156874338-746e1169-6204-4bcb-9004-9fda3230d95c.pngg" width="700" heigth="400">
 
 
 
