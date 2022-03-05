@@ -27,6 +27,18 @@
 
 
 ## Configuartion Object
+## SessionFactory Object
+## Session Object (세션 객체)
+<img src="https://user-images.githubusercontent.com/55049159/156874309-7abb7687-7232-4be9-bb5b-4fb28e20fd8e.png" width="500" heigth="400">
+> - application and database 사이의 connection 을 얻기 위함.
+> - thread safe 하지 않기 때문에 오랫동안 열어 두지 않는다.
+> - entity classes 에 대해 crud 를 제공해준다. 
+> - hibernate에서 cache를 사용, 한꺼번에 모아서 저장하는 방식을 사용한다. (퍼포먼스에 영향)
+  
+<img src="https://user-images.githubusercontent.com/55049159/156874292-2f586772-dcd0-4ed1-b9ac-90b792581329.png" width="700" heigth="400">
+
+
+
 # (1) Hibernate-introduction
 ## Ex. Spring 없이 Java Application을 이용해서 Hibernate 사용 
 
