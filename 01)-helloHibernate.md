@@ -25,6 +25,8 @@
 > - SessionFactory에서 Session을 만들고 이 세션이 JDBC를 사용하여 Database에 접근을 한다. 
 > - Transaction도 Session에서 만들어준다. 
 
+
+## Configuartion Object
 # (1) Hibernate-introduction
 ## Ex. Spring 없이 Java Application을 이용해서 Hibernate 사용 
 
