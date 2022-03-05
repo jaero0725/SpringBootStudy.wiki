@@ -13,10 +13,9 @@
 > - SessionFactory를 사용해서 session을 만들어 DB와 커뮤니케이션 한다.
 > - hibernate.cfg.xml
 > - *.hbm.xml class mappings : 객체와 테이블 사이에 매핑을 하는 부분
- 
 
+<img src="https://user-images.githubusercontent.com/55049159/156874407-6faa14af-8e1e-416d-ae41-70f5673f41a3.png" width="700" heigth="400">
 
-<img src="https://user-images.githubusercontent.com/55049159/156874372-fb109075-536b-441d-9e84-6bf8ccd20894.png" width="400" heigth="600">
 
 > ### 1) Configuration 
 > - Hibernate Config (설정정보) : hibernate.cfg.xml 을 읽음 
@@ -39,7 +38,7 @@
 > - entity classes 에 대해 crud 를 제공해준다. 
 > - hibernate에서 cache를 사용, 한꺼번에 모아서 저장하는 방식을 사용한다. (퍼포먼스에 영향)
 
-<img src="https://user-images.githubusercontent.com/55049159/156874338-746e1169-6204-4bcb-9004-9fda3230d95c.pngg" width="700" heigth="400">
+<img src="https://user-images.githubusercontent.com/55049159/156874372-fb109075-536b-441d-9e84-6bf8ccd20894.png" width="400" heigth="600">
 
 
 
